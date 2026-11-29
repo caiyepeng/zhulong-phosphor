@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+runs/checkpoints/
+runs/memory/
+*.pt
+*.pth
+*.bin
+*.safetensors
