@@ -1,0 +1,47 @@
+数据规模: {'single': 4000, 'clarify': 600, 'adversarial': 400, 'rewrites': 4000, 'long': 12}
+设备=cpu 规模=demo
+参数量=29.41M
+[A 0/250] loss=2.0399 trip=0.0000 recon=1.0101 temp=1.0298
+[A 50/250] loss=1.4022 trip=0.0438 recon=0.7677 temp=0.5907
+[A 100/250] loss=1.3666 trip=0.0642 recon=0.5783 temp=0.7240
+[A 150/250] loss=0.6679 trip=0.0000 recon=0.3912 temp=0.2767
+[A 200/250] loss=0.2313 trip=0.0110 recon=0.1161 temp=0.1042
+[A 249/250] loss=0.2804 trip=0.0022 recon=0.1197 temp=0.1586
+[B 0/500] loss=18.0281 audit=0.6781 reward=0.125
+[B 50/500] loss=13.8051 audit=0.6261 reward=0.500
+[B 100/500] loss=7.9073 audit=0.2771 reward=0.500
+[B 150/500] loss=5.5527 audit=0.2137 reward=0.625
+[B 200/500] loss=5.3025 audit=0.1197 reward=0.875
+[B 250/500] loss=4.2182 audit=0.0385 reward=0.750
+[B 300/500] loss=4.6777 audit=0.0404 reward=0.625
+[B 350/500] loss=4.3801 audit=0.1032 reward=0.750
+[B 400/500] loss=4.3990 audit=0.0373 reward=0.875
+[B 450/500] loss=3.6914 audit=0.0436 reward=0.625
+[B 499/500] loss=3.5191 audit=0.0500 reward=0.625
+[C] 冻结阈值: {'eps': 0.001, 'theta_clarify': 0.6, 'theta_escalate': 0.3, 'K': 6, 'conf_a': 1.0, 'conf_b': 0.5, 'frozen': True}  val={'intent': 0.925, 'task': 0.75, 'clarify_recall': 0.375, 'clarify_fpr': 0.0}
+评测 ZhulongBench-v1 ...
+能力雷达 ...
+训练 R0 尺子（同数据）...
+<project-root>\zhulong\model\r0_ruler.py:22: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(layer, n_layers)
+R0 参数量=33.83M
+[R0 0/750] loss=9.1590
+[R0 50/750] loss=0.9431
+[R0 100/750] loss=0.1776
+[R0 150/750] loss=0.0643
+[R0 200/750] loss=0.0170
+[R0 250/750] loss=0.0254
+[R0 300/750] loss=0.0164
+[R0 350/750] loss=0.0135
+[R0 400/750] loss=0.0097
+[R0 450/750] loss=0.0050
+[R0 500/750] loss=0.0101
+[R0 550/750] loss=0.0076
+[R0 600/750] loss=0.0001
+[R0 650/750] loss=0.0036
+[R0 700/750] loss=0.0012
+[R0 749/750] loss=0.0029
+
+通关 1/6 → ❌
+报告: <project-root>\runs\report\acceptance_report.md
+checkpoint: <project-root>\runs\checkpoints\zhulong_1.0.pt
