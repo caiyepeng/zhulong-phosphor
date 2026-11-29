@@ -1,0 +1,9 @@
+{
+  "eps": 0.001,
+  "theta_clarify": 0.6,
+  "theta_escalate": 0.3,
+  "K": 6,
+  "conf_a": 1.0,
+  "conf_b": 0.5,
+  "frozen": true
+}
