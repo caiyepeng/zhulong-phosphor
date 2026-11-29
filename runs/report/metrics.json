@@ -1,0 +1,98 @@
+{
+  "zhulong": {
+    "intent_accuracy": 0.6433333333333333,
+    "slot_f1": 0.27599999999999997,
+    "task_success": 0.4766666666666667,
+    "clarify_recall": 0.46,
+    "clarify_fpr": 0.02,
+    "multi_turn_success": 0.0,
+    "cross_session_recall": 1.0,
+    "long_memory_retention": 1,
+    "latency_ms": 20.48540581437878,
+    "oracle_calls_online": 0
+  },
+  "r0": {
+    "intent_accuracy": 1.0,
+    "slot_f1": 0.9766666666666667,
+    "task_success": 0.995,
+    "clarify_recall": 1.0,
+    "clarify_fpr": 0.0,
+    "multi_turn_success": 0.31333333333333335,
+    "cross_session_recall": 0.0,
+    "long_memory_retention": 0,
+    "latency_ms": 3155.407203435898,
+    "oracle_calls_online": 0
+  },
+  "radar": {
+    "否定": 0.0,
+    "数字": 0.15,
+    "时序": 0.85,
+    "多实体": 0.0,
+    "指代": 0.0,
+    "澄清": 1.0,
+    "记忆保持": 0.0,
+    "日程添加": 1.0,
+    "日程查询": 1.0,
+    "日程取消": 1.0,
+    "提醒": 0.4,
+    "速记": 0.25,
+    "笔记检索": 1.0,
+    "时间询问": 1.0,
+    "改期": 0.0,
+    "冲突": 0.0,
+    "组合指令": 0.0,
+    "口语": 0.1,
+    "错字": 0.9,
+    "倒装": 0.35
+  },
+  "k_curve": [
+    {
+      "K": 1,
+      "intent": 0.0,
+      "task": 0.0,
+      "avg_steps": 1.0
+    },
+    {
+      "K": 3,
+      "intent": 0.925,
+      "task": 0.75,
+      "avg_steps": 3.0
+    },
+    {
+      "K": 6,
+      "intent": 0.925,
+      "task": 0.75,
+      "avg_steps": 6.0
+    },
+    {
+      "K": 12,
+      "intent": 0.975,
+      "task": 0.8,
+      "avg_steps": 12.0
+    },
+    {
+      "K": 20,
+      "intent": 0.875,
+      "task": 0.7,
+      "avg_steps": 20.0
+    }
+  ],
+  "thresholds": {
+    "eps": 0.001,
+    "theta_clarify": 0.6,
+    "theta_escalate": 0.3,
+    "K": 6,
+    "conf_a": 1.0,
+    "conf_b": 0.5,
+    "frozen": true
+  },
+  "passed": false,
+  "wins": 1,
+  "review_gates": {
+    "p0_1_ruler_valid": true,
+    "p0_2_convergence": false,
+    "p0_3_consistent": true,
+    "p1_1_memory": true,
+    "formal_pass": false
+  }
+}
